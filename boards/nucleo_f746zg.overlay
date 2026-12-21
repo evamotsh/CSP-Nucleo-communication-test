@@ -1,0 +1,4 @@
+&usart2 {
+    current-speed = <38400>;
+    status = "okay";
+};

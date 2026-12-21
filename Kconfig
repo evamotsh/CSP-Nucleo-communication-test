@@ -1,0 +1,16 @@
+mainmenu "CSP communication test"
+
+source "Kconfig.zephyr"
+
+config DEVICE_ID
+    string "Device ID"
+    default "F7"
+    help
+      Identifies this device in communication messages.
+
+config APP_CSP_ADDRESS
+    int "CSP node address"
+    range 1 254
+    default 1
+    help
+      Unique CSP address for this board.

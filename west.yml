@@ -1,0 +1,18 @@
+manifest:
+  remotes:
+    - name: zephyrproject-rtos
+      url-base: https://github.com/zephyrproject-rtos
+
+  projects:
+    - name: zephyr
+      remote: zephyrproject-rtos
+      revision: 073e47854ede6baf45acf49aa5439cafd2a7bbf9
+      import: true
+
+    - name: libcsp
+      url: https://github.com/libcsp/libcsp
+      revision: develop
+      path: modules/lib/libcsp
+
+  self:
+    path: custom-code/csp-comm-test

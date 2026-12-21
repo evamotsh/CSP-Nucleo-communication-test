@@ -1,0 +1,12 @@
+build_f746zg/
+build_l496zg/
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.a
+*.d
+.DS_Store
